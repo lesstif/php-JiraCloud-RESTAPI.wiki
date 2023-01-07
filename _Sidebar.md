@@ -1,5 +1,7 @@
-# Overview
+# Getting Started
 ### [Quick Start](Quick-Start)
+### [Installation](Installation)
+### [Configuration](Configuration)
 
 # Test Design	
 
