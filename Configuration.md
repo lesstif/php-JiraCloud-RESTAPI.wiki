@@ -1,3 +1,5 @@
+# Configuration
+
 you can choose loads environment variables either 'dotenv' or 'array'.
 
 ## use dotenv
